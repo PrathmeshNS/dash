@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--secondary);
+  --color-muted: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.75rem;
+  --background: oklch(98% 0 0);
+  --foreground: oklch(14.5% 0 0);
+  --surface-foreground: oklch(14.5% 0 0);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(14.5% 0 0);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(14.5% 0 0);
+  --primary: oklch(50% 0.16 270);
+  --primary-foreground: oklch(98.5% 0 0);
+  --text-primary: oklch(14.5% 0 0);
+  --text-on-frosted: oklch(14.5% 0 0 / 0.803);
+  --text-secondary: oklch(40% 0 0);
+  --secondary: oklch(95% 0 0);
+  --secondary-foreground: oklch(20.5% 0 0);
+  --muted: oklch(97% 0 0);
+  --muted-foreground: oklch(55.6% 0 0);
+  --accent: oklch(97% 0 0);
+  --accent-foreground: oklch(20.5% 0 0);
+  --destructive: oklch(57.7% 0.245 27.325);
+  --border: oklch(92% 0 0);
+  --input: oklch(92% 0 0);
+  --ring: oklch(50% 0.16 270);
+  --chart-1: oklch(64.6% 0.222 41.116);
+  --chart-2: oklch(60% 0.118 184.704);
+  --chart-3: oklch(39.8% 0.07 227.392);
+  --chart-4: oklch(82.8% 0.189 84.429);
+  --chart-5: oklch(76.9% 0.188 70.08);
+  --sidebar: oklch(98% 0 0);
+  --sidebar-foreground: oklch(14.5% 0 0);
+  --sidebar-primary: oklch(20.5% 0 0);
+  --sidebar-primary-foreground: oklch(98.5% 0 0);
+  --sidebar-accent: oklch(95% 0 0);
+  --sidebar-accent-foreground: oklch(20.5% 0 0);
+  --sidebar-border: oklch(92% 0 0);
+  --sidebar-ring: oklch(70.8% 0 0);
+}
+
+.dark {
+  --background: oklch(12% 0.01 270);
+  --foreground: oklch(98.5% 0 0);
+  --card: oklch(15% 0.01 270);
+  --card-foreground: oklch(98.5% 0 0);
+  --popover: oklch(15% 0.01 270);
+  --popover-foreground: oklch(98.5% 0 0);
+  --primary: oklch(60% 0.16 270);
+  --primary-foreground: oklch(98.5% 0 0);
+  --secondary: oklch(20% 0.01 270);
+  --secondary-foreground: oklch(98.5% 0 0);
+  --muted: oklch(20% 0.01 270);
+  --muted-foreground: oklch(70.8% 0 0);
+  --accent: oklch(25% 0.01 270);
+  --accent-foreground: oklch(98.5% 0 0);
+  --destructive: oklch(70.4% 0.191 22.216);
+  --border: oklch(25% 0.01 270);
+  --input: oklch(25% 0.01 270);
+  --ring: oklch(60% 0.16 270);
+  --chart-1: oklch(48.8% 0.243 264.376);
+  --chart-2: oklch(69.6% 0.17 162.48);
+  --chart-3: oklch(76.9% 0.188 70.08);
+  --chart-4: oklch(62.7% 0.265 303.9);
+  --chart-5: oklch(64.5% 0.246 16.439);
+  --sidebar: oklch(15% 0.01 270);
+  --sidebar-foreground: oklch(98.5% 0 0);
+  --sidebar-primary: oklch(60% 0.16 270);
+  --sidebar-primary-foreground: oklch(98.5% 0 0);
+  --sidebar-accent: oklch(25% 0.01 270);
+  --sidebar-accent-foreground: oklch(98.5% 0 0);
+  --sidebar-border: oklch(25% 0.01 270);
+  --sidebar-ring: oklch(60% 0.16 270);
+}
+
+.frosted {
+  @apply bg-white/10 dark:bg-black/35 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-sm;
+}
+
+.frosted-theme-dark .frosted {
+  @apply bg-black/35 backdrop-blur-md border border-white/10 shadow-sm;
+}
+
+.frosted-theme-light .frosted {
+  @apply bg-white/5 dark:bg-white/5 backdrop-blur-md border border-white/10 dark:border-white/10 shadow-sm;
+}
+
+.frosted-theme-light {
+  --foreground: oklch(100% 0.00011 271.152);
+  --surface-foreground: oklch(100% 0.00011 271.152);
+  --text-primary: oklch(100% 0.00011 271.152);
+  --text-secondary: oklch(80% 0.00011 271.152);
+  color: var(--foreground);
+}
+
+.frosted.dark {
+  @apply bg-black/25 backdrop-blur-md border border-white/10 shadow-sm;
+}
+
+.frosted.light {
+  @apply bg-white/5 dark:bg-white/5 backdrop-blur-md border border-white/10 dark:border-white/10 shadow-sm;
+}
+
+.hover-frosted:hover {
+  @apply bg-white/10 dark:bg-black/45 backdrop-blur-md border border-white/20 dark:border-white/10 shadow-sm;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE/Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;             /* Chrome/Safari */
+}
+
+.responsive-glance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 96px auto;
+  grid-template-areas:
+    "clock clock"
+    "gl1 gl2";
+  align-items: center;
+  justify-items: center;
+}
+
+@media (min-width: 768px) {
+  .responsive-glance-grid {
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: "gl1 clock gl2";
+    gap: 0.5rem;
+  }
+}
+
+.area-clock { grid-area: clock; width:100%; }
+.area-gl1   { grid-area: gl1; }
+.area-gl2   { grid-area: gl2; }
+
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
