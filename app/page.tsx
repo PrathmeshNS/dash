@@ -84,18 +84,6 @@ export default function LandingPage() {
                   </Link>
                 </div>
               </div>
-              
-              {/* Dashboard Screenshot Placeholder */}
-              <div className="mt-16 flow-root sm:mt-24">
-                <div className="-m-2 rounded-xl bg-slate-900/5 p-2 ring-1 ring-inset ring-slate-900/10 lg:-m-4 lg:rounded-2xl lg:p-4">
-                  <div className="rounded-md bg-white shadow-2xl ring-1 ring-slate-900/10 overflow-hidden aspect-video flex items-center justify-center border border-slate-100">
-                     <div className="text-center">
-                       <LayoutDashboard className="mx-auto h-12 w-12 text-slate-300 mb-4" />
-                       <p className="text-slate-400 font-medium">Dashboard Interface Preview</p>
-                     </div>
-                  </div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
